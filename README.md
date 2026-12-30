@@ -4,7 +4,7 @@ I built this report to understand how order volume, delivery delays and cancella
 
 One question I wanted to answer was why revenue grew in August 2025. Were customers spending more per order, or were more orders getting completed? The report helped me separate those two effects.
 
-[Power BI Dashboard](./Food-Delivery-Analytics-Teal.pbix) | [PDF Report](./Food-Delivery-Analytics.pdf) | [Dataset](./Dataset/dataset.xlsx)
+[Power BI Dashboard](Food-Delivery-Analytics.pbix) | [PDF Report](./Food-Delivery-Analytics.pdf) | [Dataset](./Dataset/dataset.xlsx)
 
 ## Dashboard Preview
 
